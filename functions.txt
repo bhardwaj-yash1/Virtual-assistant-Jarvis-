@@ -1,0 +1,7 @@
+speak
+open app
+deep seek response
+tske command
+greet
+wakeup word
+get news
